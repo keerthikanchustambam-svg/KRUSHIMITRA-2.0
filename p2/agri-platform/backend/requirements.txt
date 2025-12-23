@@ -1,0 +1,5 @@
+flask
+pymongo
+flask-cors
+python-dotenv
+requests
